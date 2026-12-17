@@ -1,6 +1,6 @@
 {
   "name": "@cryptoapis-io/mcp-prepare-transactions",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "description": "MCP server for building unsigned transactions on EVM, Tezos, Solana, Kaspa, XRP, UTXO, and Tron via Crypto APIs",
   "license": "MIT",
   "author": "Crypto APIs, Inc.",

@@ -1,5 +1,11 @@
 # @cryptoapis-io/mcp-prepare-transactions
 
+## 0.7.0
+
+### Minor Changes
+
+- `prepare_transactions_evm` no longer accepts `gasLimit` or `gasPrice`: the REST API rejected both, so the gas limit and gas price are always estimated. All three actions (prepare-transaction-from-address, prepare-fungible-token-transfer, prepare-nft-transfer) now offer an optional `feePriority` (slow, standard, fast; defaults to standard) instead.
+
 ## 0.6.1
 
 ### Patch Changes

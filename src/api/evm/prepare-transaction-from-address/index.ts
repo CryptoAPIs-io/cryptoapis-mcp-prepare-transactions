@@ -7,8 +7,6 @@ export type PrepareTransactionFromAddressInput = {
     toAddress: string;
     value: string;
     feePriority?: "slow" | "standard" | "fast";
-    gasLimit?: string;
-    gasPrice?: string;
 } & RequestMetadata;
 
 export async function prepareTransactionFromAddress(
@@ -27,8 +25,6 @@ export async function prepareTransactionFromAddress(
                         recipient: input.toAddress,
                         amount: input.value,
                         fee: { priority: input.feePriority ?? "standard" },
-                        ...(input.gasLimit != null && { gasLimit: input.gasLimit }),
-                        ...(input.gasPrice != null && { gasPrice: input.gasPrice }),
                     },
                 },
             },

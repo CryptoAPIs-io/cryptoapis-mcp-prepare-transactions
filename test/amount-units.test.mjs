@@ -26,20 +26,6 @@ test("evm value describes whole native coins, not wei", () => {
     );
 });
 
-test("evm gasLimit describes that the API rejects it", () => {
-    assert.strictEqual(
-        PrepareTransactionsEvmToolSchema.shape.gasLimit.description,
-        "Not accepted by the API: setting it makes the request fail with extra_body_attributes. Leave it unset; the gas limit is estimated"
-    );
-});
-
-test("evm gasPrice describes that the API rejects it", () => {
-    assert.strictEqual(
-        PrepareTransactionsEvmToolSchema.shape.gasPrice.description,
-        "Not accepted by the API: setting it makes the request fail with extra_body_attributes. Leave it unset; the gas price is estimated"
-    );
-});
-
 test("evm amount describes whole tokens, not base units", () => {
     assert.strictEqual(
         PrepareTransactionsEvmToolSchema.shape.amount.description,

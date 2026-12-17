@@ -33,8 +33,7 @@ Actions:
                     fromAddress: input.fromAddress!,
                     toAddress: input.toAddress!,
                     value: input.value!,
-                    gasLimit: input.gasLimit,
-                    gasPrice: input.gasPrice,
+                    feePriority: input.feePriority,
                 });
                 break;
             case "prepare-fungible-token-transfer":
@@ -44,6 +43,7 @@ Actions:
                     toAddress: input.toAddress!,
                     contractAddress: input.contractAddress!,
                     amount: input.amount!,
+                    feePriority: input.feePriority,
                 });
                 break;
             case "prepare-nft-transfer":
@@ -53,6 +53,7 @@ Actions:
                     toAddress: input.toAddress!,
                     contractAddress: input.contractAddress!,
                     tokenId: input.tokenId!,
+                    feePriority: input.feePriority,
                 });
                 break;
             default:
