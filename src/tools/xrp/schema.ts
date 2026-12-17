@@ -9,7 +9,7 @@ export const PrepareTransactionsXrpToolSchema = z
         network: z.enum(["mainnet", "testnet"]).describe("Network name"),
         fromAddress: z.string().min(1).optional().describe("Sender's XRP address (required)"),
         toAddress: z.string().min(1).optional().describe("Recipient's XRP address (required)"),
-        amount: z.string().optional().describe("Amount in drops (required)"),
+        amount: z.string().optional().describe("Amount in whole XRP, not drops, e.g. \"20\" for 20 XRP (required)"),
         feePriority: z
             .enum(["slow", "standard", "fast"])
             .optional()

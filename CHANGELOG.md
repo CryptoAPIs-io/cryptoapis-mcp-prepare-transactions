@@ -1,5 +1,11 @@
 # @cryptoapis-io/mcp-prepare-transactions
 
+## 0.6.1
+
+### Patch Changes
+
+- Amount descriptions now state the unit the REST API applies (the API multiplies these amounts itself): `prepare_transactions_evm` `value` and the `prepare-evm-transaction` prompt `amount` are whole native coins (not wei), the EVM token `amount` is whole tokens, `prepare_transactions_xrp` `amount` is whole XRP (not drops), and `prepare_transactions_tron` `amount` is whole TRX for native-coins and whole tokens for trc20-tokens (not sun or token base units). No value sent by a tool changes. `prepare_transactions_evm` `gasPrice` and `gasLimit` are now documented as not accepted by the API: setting either makes the request fail, so leave them unset.
+
 ## 0.6.0
 
 ### Minor Changes

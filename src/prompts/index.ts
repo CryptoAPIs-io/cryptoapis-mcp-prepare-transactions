@@ -14,7 +14,7 @@ export function registerPrompts(server: McpServer): void {
                 network: z.string().describe("Network name (e.g. mainnet, sepolia, testnet)"),
                 fromAddress: z.string().describe("Sender address"),
                 toAddress: z.string().describe("Recipient address"),
-                amount: z.string().describe("Amount in the native coin's smallest unit (e.g. wei)"),
+                amount: z.string().describe("Amount in whole native coins, not wei, e.g. \"0.001\" for 0.001 ETH"),
             },
         },
         (args): GetPromptResult => ({

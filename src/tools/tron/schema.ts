@@ -13,7 +13,7 @@ export const PrepareTransactionsTronToolSchema = z
             .string()
             .optional()
             .describe(
-                "Amount in sun for native-coins, or token base units for trc20-tokens (required for native-coins, trc20-tokens)"
+                "Amount in whole units, not sun or token base units: whole TRX for native-coins (e.g. \"2\" for 2 TRX), whole tokens for trc20-tokens (e.g. \"1.5\" for 1.5 tokens) (required for native-coins, trc20-tokens)"
             ),
         contract: z
             .string()
